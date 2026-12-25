@@ -19,6 +19,7 @@ I study Computer Science and Engineering (Data Science) at Mar Athanasius Colleg
 | Project | What it demonstrates |
 | --- | --- |
 | [RevOps Shield](https://github.com/Vishnu912py/odoo-hackathon-subscription-management-system) | Subscription management from quotation through recurring billing, with role-based access, a customer portal, and database tests. |
+| [Blanket Run](https://github.com/Vishnu912py/Blanket-Run) | AWS Winter Hacks prototype for coordinating clothing donations, with a React interface, Node.js API, conflict-safe reservations and a DynamoDB conditional-write adapter tested with a simulated store. |
 | [Dynamic Emergency Evacuation Planner](https://github.com/Vishnu912py/dynamic-emergency-evacuation-planner) | A React and FastAPI simulation that uses A* pathfinding to reroute occupants as fire spreads. |
 | [SmartNAWI](https://github.com/Vishnu912py/Auto-NAWI/tree/main/SIH-DEMO-main) | A Smart India Hackathon project for managing weighing-instrument tests, evaluating compliance, and generating certificates. |
 | [DevDayHack](https://github.com/Vishnu912py/DevDayHack) | A Node.js prototype for a Malayalam-speaking game character, with a mock dialogue backend and short-term conversation memory. |
